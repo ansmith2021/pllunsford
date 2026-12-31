@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>P.L. Lunsford — spooky hotel</title>
+  <rect id="background" width="64" height="64" rx="12" fill="#0f3d2e"/>
+  <circle cx="32" cy="30" r="27" fill="#f6f0e2"/>
+  <path fill="#091b16" d="M8 60 V40 H4 L16 26 V20 H20 V30 L23 34 V31 H20 L30 17 V8 L32 4 L34 8 V17 L44 31 H41 V34 L48 24 L60 40 H56 V60 Z"/>
+  <path fill="#ffc94a" d="M28 32 V27 A4 4 0 0 1 36 27 V32 Z M28 32 V28 H36 V36 H28 Z"/>
+  <rect x="12" y="40" width="8" height="8" fill="#ffc94a"/>
+  <rect x="44" y="40" width="8" height="8" fill="#ffc94a"/>
+  <path fill="#ffc94a" d="M28 60 V48 A4 4 0 0 1 36 48 V60 Z"/>
+  <rect x="4" y="58" width="56" height="2" fill="#f6f0e2"/>
+
+</svg>
